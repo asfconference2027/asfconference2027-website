@@ -36,12 +36,13 @@ const ACCOMMODATIONS: Accommodation[] = [
     ],
     website: "https://www.chillagoeaccommodationvillage.com.au",
     phone: "07 4094 7177",
+    email: "debwindhaus@gmail.com",
   },
   {
     name: "Post Office Hotel",
     image: postOfficeHotelImage,
     paragraphs: [
-      "The Post Office Hotel — known to locals as the \"Top Pub\" — is a lively spot right across the road from the conference venue. Budget accommodation with air-conditioned shared-facility rooms is available upstairs, alongside dining and a beer garden.",
+      'The Post Office Hotel, known to locals as the "Top Pub", is a lively spot right across the road from the conference venue. Budget accommodation with air-conditioned shared-facility rooms is available upstairs, alongside dining and a beer garden.',
     ],
     website: "https://www.chillagoepub.com.au",
     phone: "07 4094 7119",
@@ -51,7 +52,8 @@ const ACCOMMODATIONS: Accommodation[] = [
     name: "Chillagoe Cabins",
     image: cabinsImage,
     paragraphs: [
-      "Described by the Lonely Planet as \"the best accommodation in Chillagoe,\" Chillagoe Cabins offers charming, self-contained cottages styled after 19th-century miner's huts, featuring modern conveniences and garden settings.",
+      'Described by the Lonely Planet as "the best accommodation in Chillagoe," Chillagoe Cabins offers charming, self-contained cottages styled after 19th-century miner\'s huts, featuring modern conveniences and garden settings.',
+      "Please note: Chillagoe Cabins is fully booked every Wednesday and Thursday night by Savannahlander tour groups, so it is only suitable if you are not staying for the full conference week.",
     ],
     website: "https://www.chillagoe.com/",
     phone: "07 40947 206",
@@ -61,7 +63,7 @@ const ACCOMMODATIONS: Accommodation[] = [
     name: "Chillagoe Cockatoo Hotel Motel",
     image: cockatooHotelImage,
     paragraphs: [
-      "Chillagoe Hotel Motel — better known as the \"Bottom Pub\" — is a welcoming spot just a short stroll from the Top Pub, offering air-conditioned rooms with private bathrooms and dining options.",
+      'Chillagoe Hotel Motel, better known as the "Bottom Pub", is a welcoming spot just a short stroll from the Top Pub, offering air-conditioned rooms with private bathrooms and dining options.',
     ],
     website: "https://www.chillagoecockatoohotel.com.au",
     phone: "07 4094 7168",
@@ -110,12 +112,16 @@ function Accommodation() {
                   ))}
                   <p className="accommodation-contact">
                     <a href={stay.website} target="_blank" rel="noreferrer">
-                      {stay.website.replace(/^https?:\/\//, "").replace(/\/$/, "")}
+                      {stay.website
+                        .replace(/^https?:\/\//, "")
+                        .replace(/\/$/, "")}
                     </a>
                     {stay.phone && (
                       <>
                         {" · "}
-                        <a href={`tel:${stay.phone.replace(/\s+/g, "")}`}>{stay.phone}</a>
+                        <a href={`tel:${stay.phone.replace(/\s+/g, "")}`}>
+                          {stay.phone}
+                        </a>
                       </>
                     )}
                     {stay.email && (
