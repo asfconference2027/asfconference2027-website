@@ -47,3 +47,36 @@
     grid-template-columns: 1fr;
   }
 }
+
+.caving-wns {
+  margin-top: 1rem;
+  padding-top: 2.5rem;
+  border-top: 1px solid var(--line);
+}
+
+.caving-wns h2 {
+  margin: 0 0 0.75rem;
+  font-family: var(--font-display);
+  font-weight: normal;
+  font-size: 1.6rem;
+  color: var(--ink);
+}
+
+.caving-wns p,
+.caving-wns-list {
+  margin: 0 0 1rem;
+  color: var(--ink-soft);
+  line-height: 1.6;
+}
+
+.caving-wns-list {
+  padding-left: 1.25rem;
+}
+
+.caving-wns-list li {
+  margin-bottom: 0.4rem;
+}
+
+.caving-wns p:last-child {
+  margin-bottom: 0;
+}
